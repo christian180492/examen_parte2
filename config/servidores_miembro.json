@@ -1,0 +1,9 @@
+[
+  {
+    "id": "mcp-vuelos",
+    "type": "http",
+    "endpoint": "http://localhost:9003/mcp",
+    "enabled": true,
+    "descripcion": "Servidor de herramientas para gesti\u00f3n de vuelos de VuelaConNosotros"
+  }
+]

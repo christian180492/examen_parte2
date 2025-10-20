@@ -1,0 +1,32 @@
+2025-10-18 15:50:15,528 - INFO - Starting MCP Composer CLI...
+2025-10-18 15:50:15,529 - INFO - Adding arguments...
+2025-10-18 15:50:15,530 - INFO - Setting SERVER_CONFIG_FILE_PATH to /mnt/c/Users/chris/OneDrive/Documentos/proyectos_personales/examen_itti/config/servidores_miembro.json
+2025-10-18 15:50:15,531 - INFO - Running MCP Composer with dynamic configuration... None
+2025-10-18 15:50:15,532 - INFO - Running MCP Composer without OAuth
+2025-10-18 15:50:15,536 - INFO - Using local file storage: /mnt/c/Users/chris/OneDrive/Documentos/proyectos_personales/examen_itti/config/servidores_miembro.json
+2025-10-18 15:50:15,559 - INFO - No database config provided, using local file storage
+2025-10-18 15:50:15,587 - WARNING - No curl base directory found at /home/christian/miniconda3/envs/examen_chatbot/lib/python3.11/site-packages/mcp_composer/core/custom_tool/curl
+2025-10-18 15:50:15,591 - INFO - Setting up 1 servers from config
+2025-10-18 15:50:15,591 - INFO - Setting up 0 CLI servers and 1 DB servers...
+2025-10-18 15:50:15,592 - INFO - Building Member Server with config: {'id': 'mcp-vuelos', 'type': 'http', 'endpoint': 'http://localhost:9003/mcp', 'enabled': True, 'descripcion': 'Servidor de herramientas para gestión de vuelos de VuelaConNosotros'}
+2025-10-18 15:50:15,592 - INFO - Building new 'http' Server
+2025-10-18 15:50:15,592 - INFO - Building MCP server with transport type: http
+2025-10-18 15:50:15,592 - INFO - Building MCP server with transport type: http
+2025-10-18 15:50:15,604 - INFO - Updated server 'mcp-vuelos' in local file
+2025-10-18 15:50:15,606 - INFO - Mounted MCP server:mcp-vuelos
+2025-10-18 15:58:28,363 - INFO - Starting MCP Composer CLI...
+2025-10-18 15:58:28,364 - INFO - Adding arguments...
+2025-10-18 15:58:28,364 - INFO - Setting SERVER_CONFIG_FILE_PATH to /mnt/c/Users/chris/OneDrive/Documentos/proyectos_personales/examen_itti/config/servidores_miembro.json
+2025-10-18 15:58:28,366 - INFO - Running MCP Composer with dynamic configuration... None
+2025-10-18 15:58:28,367 - INFO - Running MCP Composer without OAuth
+2025-10-18 15:58:28,371 - INFO - Using local file storage: /mnt/c/Users/chris/OneDrive/Documentos/proyectos_personales/examen_itti/config/servidores_miembro.json
+2025-10-18 15:58:28,390 - INFO - No database config provided, using local file storage
+2025-10-18 15:58:28,419 - WARNING - No curl base directory found at /home/christian/miniconda3/envs/examen_chatbot/lib/python3.11/site-packages/mcp_composer/core/custom_tool/curl
+2025-10-18 15:58:28,424 - INFO - Setting up 1 servers from config
+2025-10-18 15:58:28,424 - INFO - Setting up 0 CLI servers and 1 DB servers...
+2025-10-18 15:58:28,425 - INFO - Building Member Server with config: {'id': 'mcp-vuelos', 'type': 'http', 'endpoint': 'http://localhost:9003/mcp', 'enabled': True, 'descripcion': 'Servidor de herramientas para gestión de vuelos de VuelaConNosotros'}
+2025-10-18 15:58:28,425 - INFO - Building new 'http' Server
+2025-10-18 15:58:28,425 - INFO - Building MCP server with transport type: http
+2025-10-18 15:58:28,425 - INFO - Building MCP server with transport type: http
+2025-10-18 15:58:28,436 - INFO - Updated server 'mcp-vuelos' in local file
+2025-10-18 15:58:28,439 - INFO - Mounted MCP server:mcp-vuelos
